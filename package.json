@@ -1,0 +1,9 @@
+{
+  "name": "ev-bms-dashboard",
+  "version": "1.0.0",
+  "description": "Live public dashboard for the ESP32 EV battery thermal management device (MQTT -> web)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "mqtt": "5.10.1" }
+}
